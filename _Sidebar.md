@@ -1,5 +1,6 @@
 **Useful Links**
 * [README](https://github.com/pimoroni/automation-hat/blob/master/README.md)
+* [Hardware Reference](https://github.com/pimoroni/automation-hat/blob/master/documentation/REFERENCE.md)
 * [Getting Started Guide](https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-automation-hat-and-phat)
 
 **Shop**
